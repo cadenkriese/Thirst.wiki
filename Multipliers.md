@@ -1,4 +1,5 @@
 ![](http://i.imgur.com/jxNdNDo.png)
+
 Multipliers were added in version 1.4.1, they change how quick a players thirst goes down and they are completely configurable.
 
 The current multipliers are:
