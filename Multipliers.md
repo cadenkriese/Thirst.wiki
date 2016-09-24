@@ -11,7 +11,6 @@ You can modify/disable any of those to you're liking, and allow the plugin to be
 
 ## Config:
 
-`
 ---------------Multipliers---------------
 
  BIOMES
@@ -50,4 +49,4 @@ DayMultiplier: 0
  Desc: How much quicker you want thirst to be removed when it is night, put 0 to make no thirst removed, put negative to make thirst take longer to be removed.
  Type: Integer
  Default: 0
-NightMultiplier: 0`
+NightMultiplier: 0
