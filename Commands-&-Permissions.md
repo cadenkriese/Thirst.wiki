@@ -1,4 +1,5 @@
 ![](http://i.imgur.com/oFwlWKH.png)
+
 As of the **latest version** these are the commands you can run, including aliases.
 
 * /thirst, Displays basic plugin info.
@@ -10,6 +11,7 @@ As of the **latest version** these are the commands you can run, including alias
 * /thirst rl, Alias for /thirst reload.
 
 ![](http://i.imgur.com/Yse43uz.png)
+
 As of the **latest version** these are the permissions for the plugin.
 
 * thirst.command, gives access to /thirst
