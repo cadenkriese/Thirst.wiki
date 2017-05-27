@@ -13,7 +13,11 @@ Incase you don't know what a placeholder prefix is it is the text that comes bef
 ## Placeholders
 As of the latest version we have 4 placeholders, but feel free to suggest more in [the discussion.](https://www.spigotmc.org/threads/thirst.154422/)
 
-* %gkthirst_thirstmessage% || displays the thirst message defined in the config.
-* %gkthirst_thirstbar% || displays the players thirstbar.
-* %gkthirst_thirstpercent% || displays the percent of thirst the player has left with color codes.
-* %gkthirst_thirstremoval% || displays the speed at which a players thirst is being removed in seconds.
+* %gkthirst_thirstmessage% || Displays the thirst message defined in the config.
+* %gkthirst_thirstbar% || Displays the players thirstbar.
+* %gkthirst_thirstpercent% || Displays the percent of thirst the player has left with color codes.
+* %gkthirst_thirstremovalspeed% || Displays the speed at which a players thirst is being removed in seconds.
+* %gkthirst_thirstremovalamount% || Displays the amount of thirst that is removed every thirstremovalspeed.
+
+## MVDWPlaceholderAPI
+As of version 1.8.1 MVDWPlaceholderAPI is also supported with the same placeholders as PlaceholderAPI just with {} surrounding them instead of %%.
